@@ -4,9 +4,12 @@ Raw images are **not** committed to this repo (see `.gitignore`) — both to kee
 the repo small and to respect dataset usage terms.
 
 ## Source dataset
-- TBD: Fitzpatrick17k or SCIN (decision pending — see project notes)
-- Once finalized, this section will document: download link, license terms,
-  citation, and any preprocessing/filtering applied before annotation.
+- [SCIN (Skin Condition Image Network)](https://github.com/google-research-datasets/scin),
+  Google/Stanford. Licensed under CC BY 4.0 — attribution required, no
+  non-commercial restriction. Full license text:
+  https://github.com/google-research-datasets/scin/blob/main/LICENSE
+- Filtered locally to a face/head-relevant, skincare-focused subset via
+  `src/filter_face_skincare.py` (87 cases, 200 images, spanning Acne, Rosacea, Perioral Dermatitis, Keratosis pilaris, and Post-Inflammatory hyperpigmentation).
 
 ## Reproducing the dataset locally
 1. Run `src/download_data.py` (to be added) to fetch the raw dataset.

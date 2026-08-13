@@ -16,15 +16,16 @@ faithful representation of the problem and opens the door to downstream use
 (tracking change over time, targeting analysis to specific regions).
 
 ## Approach
-1. **Dataset**: Fitzpatrick17k / SCIN (dermatology images with condition
-   labels) — see `data/README.md` for details once finalized.
+1. **Dataset**: [SCIN](https://github.com/google-research-datasets/scin)
+   (Skin Condition Image Network), filtered to a face/head-relevant, skincare-focused subset (Acne, Rosacea, Perioral Dermatitis, Keratosis
+   pilaris, Post-Inflammatory hyperpigmentation) — see `data/README.md`
+   for full sourcing and citation details.
 2. **Annotation**: Polygon segmentation masks created via Roboflow, exported
    in YOLO-seg format.
 3. **Model**: YOLO11 segmentation (`yolo11n-seg.pt` as baseline), fine-tuned
    on the annotated subset.
-4. **Evaluation**: mAP@0.5 (mask), per-class IoU, and — importantly — a
-   stratified breakdown of performance across Fitzpatrick skin types to check
-   for the bias issues well-documented in dermatology AI.
+4. **Evaluation**: mAP@0.5 (mask), per-class IoU, and — importantly — a stratified breakdown of performance across Fitzpatrick skin type to check for the bias issues well-documented in dermatology AI (SCIN includes
+   both self-reported and dermatologist-assessed Fitzpatrick labels).
 
 ## Project structure
 ```
