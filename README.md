@@ -1,7 +1,7 @@
 # Skin Condition Detection & Segmentation
 
 A computer vision project that detects and segments visible skin conditions
-(e.g., acne, hyperpigmentation, redness) in facial images using a fine-tuned
+(e.g., Acne, Rosacea, Perioral Dermatitis, Keratosis pilaris, and Post-Inflammatory hyperpigmentation) in facial images using a fine-tuned
 YOLO11 segmentation model — producing pixel-level masks rather than a single
 whole-face classification.
 
